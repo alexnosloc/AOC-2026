@@ -4,3 +4,26 @@
 
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
+
+# Advent of Code personal inputs
+inputs/
+
+# Scala / sbt build files
+target/
+project/target/
+project/project/
+
+# Metals
+.metals/
+.bloop/
+.bsp/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
